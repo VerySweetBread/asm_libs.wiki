@@ -54,6 +54,7 @@ _Returns:_
 
 ### `file.content`
 Get content of file
+
 _Args:_
 * **file object** (address)
 
@@ -62,6 +63,7 @@ _Returns:_
 
 ### `file.close`
 Close file
+
 _Args:_
 * **file object** (address)
 
@@ -78,12 +80,14 @@ _Returns:_
 
 # string
 ### `string.copy`
+
 _Args:_
 * **string** (address)
 * **address** (address)
 
 ### `string.len`
 Get length of string
+
 _Args:_
 * **string** (address)
 
@@ -91,6 +95,7 @@ _Returns:_
 * **length** (dword)
 
 ### `string.parse_int`
+
 _Args:_
 * **integer** (dword)
 
@@ -100,6 +105,7 @@ _Returns:_
 
 # network
 ### `network.get_ip`
+
 _Args:_
 * **hostname** (address)
 
@@ -107,6 +113,7 @@ _Returns:_
 * **IP** (dword)
 
 ### `network.IP_to_str`
+
 _Args:_
 * **IP** (dword)
 
