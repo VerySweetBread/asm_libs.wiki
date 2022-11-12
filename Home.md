@@ -40,3 +40,24 @@ Prints new line
 ### `exit`
 
 Safe exit from the program
+
+
+# file
+### `file.open`
+
+_Args:_
+* **filename** (address)
+
+_Returns:_
+* **file object** (address)
+
+### `file.content`
+_Args:_
+* **file object** (address)
+
+_Returns:_
+* **content** (address)
+
+### `file.close`
+_Args:_
+* **file object** (address)
